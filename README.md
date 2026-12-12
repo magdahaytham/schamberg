@@ -1,4 +1,4 @@
-# schamberg
+# Schamberg
 # Research Paper 1: Continuous Action Deep Reinforcement Learning for Propofol Dosing During General Anesthesia
 
 ## 1. Paper Information
